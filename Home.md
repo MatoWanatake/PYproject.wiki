@@ -5,3 +5,5 @@ Welcome to the PYproject wiki!
 ## [Backend Routes](https://github.com/MatoWanatake/PYproject/wiki/Backend-Routes)
 
 ## [User Stories](https://github.com/MatoWanatake/PYproject/wiki/User-Stories)
+
+## [Database Schema](https://github.com/MatoWanatake/PYproject/wiki/Database-Schema)
