@@ -1,3 +1,3 @@
-Once we get near the css part I will add the wire frame here for reference to guide us.
+Please view wireframe in pdf link below.
 
-to be continued..
+[SplitBill copy.pdf](https://github.com/user-attachments/files/19728784/SplitBill.copy.pdf)
