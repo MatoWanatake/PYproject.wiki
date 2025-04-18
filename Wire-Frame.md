@@ -17,4 +17,6 @@
 ![SplitBill-19](https://github.com/user-attachments/assets/655c4867-2504-40c5-874f-e2d03461f7e2)
 ![SplitBill-20](https://github.com/user-attachments/assets/629aac48-1260-4029-8c17-268543e64e9d)
 ![SplitBill-21](https://github.com/user-attachments/assets/88dfe178-42e8-4bc8-8213-b5effd32bb2d)
-
+![SplitBill-22](https://github.com/user-attachments/assets/691bcb36-cdd2-42a7-bfc8-ba431c6581d0)
+![SplitBill-23](https://github.com/user-attachments/assets/7832d162-2459-4d71-afc0-29f4a7414adf)
+![SplitBill-24](https://github.com/user-attachments/assets/1becad85-bea0-4478-a02d-3382c353fe82)
